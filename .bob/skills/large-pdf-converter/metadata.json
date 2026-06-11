@@ -1,0 +1,9 @@
+{
+  "name": "large-pdf-converter",
+  "description": "Convert a large PDF into organized per-section Markdown files with real images extracted",
+  "category": "document-processing",
+  "tags": ["pdf", "markdown", "conversion", "docling", "large-docs"],
+  "version": "1.0.0",
+  "created": "2026-06-11",
+  "updated": "2026-06-11"
+}

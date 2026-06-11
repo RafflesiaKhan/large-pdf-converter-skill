@@ -1,0 +1,2 @@
+# Force-track the sample PDF so it ships with the repo
+!*.pdf
